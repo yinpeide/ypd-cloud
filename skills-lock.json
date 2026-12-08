@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "alibaba-java-development-guide": {
+      "commit": "88cda1e80ad9acb32b259af5f8f77b963fa4fc64",
+      "computedHash": "c1682e2009b9ce87e6394e61bf706ab15eb4e06ca6760db781049749199f6c19",
+      "skillPath": "SKILL.md",
+      "source": "Sxuan-Coder/alibaba-java-development-guide",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
