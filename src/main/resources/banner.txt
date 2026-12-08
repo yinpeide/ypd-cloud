@@ -1,0 +1,14 @@
+┌────────────────────────────────────────────────────────────────────────────┐
+│                                                                            │
+│                                                                            │
+│   Welcome ypd Claude!                      Tips for getting started      │
+│                                             Ask Claude to create a new app │
+│        ▄▄▄▄                                 or clone a repository          │
+│      ▄█    █▄                                                              │
+│      ██    ██                            Recent activity                   │
+│      ██    ██                              No recent activity              │
+│        ▀█ █▀                                                               │
+│                                                                            │
+│ glm-5.3-flashx  API Usage Billing ·                                          │
+└────────────────────────────────────────────────────────────────────────────┘
+/model to try glm-5.3-flashx
